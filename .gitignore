@@ -1,0 +1,15 @@
+# SEC data ZIPs (large, not code)
+*.zip
+
+# Output CSVs (generated files, not code)
+bdc_subset_*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
